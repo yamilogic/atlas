@@ -45,6 +45,8 @@ import sys
 import tomllib
 from pathlib import Path
 
+import utils.transport
+import utils.session
 # Rules whose Go regex has no Rust `regex` equivalent. Populated by running the
 # `vendor_rules_all_compile` test and recording what it rejects; each entry
 # should say why. An empty list means the whole corpus ported cleanly.
